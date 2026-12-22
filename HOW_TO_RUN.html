@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Ignition Interlock - Portable Setup & Demo Guide</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0b0f19;
+      color: #e2e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      padding: 30px 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 35px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #1e293b;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      padding: 4px 14px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      border: 1px solid rgba(52, 211, 153, 0.3);
+    }
+    h1 {
+      font-size: 28px;
+      color: #f8fafc;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #94a3b8;
+      font-size: 15px;
+    }
+    .launch-card {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid #3b82f6;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 30px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+    .launch-card h2 {
+      color: #60a5fa;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+    .launch-card p {
+      color: #cbd5e1;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-block;
+      background: #3b82f6;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: #2563eb; }
+    .btn-green { background: #10b981; }
+    .btn-green:hover { background: #059669; }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 35px;
+    }
+    .step-card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 10px;
+      padding: 20px;
+      position: relative;
+    }
+    .step-num {
+      width: 32px;
+      height: 32px;
+      background: #3b82f6;
+      color: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    .step-card h3 {
+      font-size: 16px;
+      color: #f1f5f9;
+      margin-bottom: 8px;
+    }
+    .step-card p {
+      font-size: 13.5px;
+      color: #94a3b8;
+    }
+    .demo-rules {
+      background: #131c2e;
+      border: 1px solid #233554;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+    .demo-rules h3 {
+      color: #38bdf8;
+      margin-bottom: 14px;
+    }
+    .rule-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+    .rule-bullet {
+      min-width: 22px;
+      font-weight: bold;
+    }
+    .rule-green { color: #34d399; }
+    .rule-red { color: #f87171; }
+    .rule-amber { color: #fbbf24; }
+    .footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+      margin-top: 40px;
+      border-top: 1px solid #1e293b;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">100% Portable Package</div>
+      <h1>Smart Ignition Interlock & Driver Eligibility System</h1>
+      <p class="subtitle">Real-Time Telemetry & Demonstration Dashboard (Chrome & Edge Compatible)</p>
+    </header>
+
+    <div class="launch-card">
+      <h2>Ready to Start on this Laptop?</h2>
+      <p>Simply click below to launch the dashboard in your browser, or double-click <strong>START_DASHBOARD.bat</strong> in this folder.</p>
+      <a href="index.html" class="btn btn-green">Open Dashboard (index.html)</a>
+    </div>
+
+    <h2 style="font-size: 18px; margin-bottom: 15px; color: #f8fafc;">3 Quick Steps to Connect:</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>Plug in Hardware</h3>
+        <p>Connect your ESP32 board to any USB port on this laptop using a data-capable Micro-USB / Type-C cable.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>Open Dashboard</h3>
+        <p>Double-click <strong>START_DASHBOARD.bat</strong> or open <strong>index.html</strong> in Google Chrome or Microsoft Edge.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>Click Connect USB</h3>
+        <p>In the top-right toolbar, select <strong>115200 Baud</strong>, click <strong>Connect USB</strong>, and choose your ESP32's COM port.</p>
+      </div>
+    </div>
+
+    <div class="demo-rules">
+      <h3>System Logic & Demonstration Cheat Sheet</h3>
+      <div class="rule-item">
+        <span class="rule-bullet rule-red">✕</span>
+        <div><strong>No Driver (Weight &lt; 3.0 kg):</strong> Engine is LOCKED (Motor Stopped, Buzzer Silent, OLED shows <code>[NO DRIVER]</code>).</div>
+      </div>
+      <div class="rule-item">
+        <span class="rule-bullet rule-amber">⚠</span>
+        <div><strong>Underage / Child Driver (3.0 kg &le; Weight &lt; 15.0 kg):</strong> Engine is LOCKED (Motor Stopped, Buzzer beeps 180ms intermittent alert).</div>
+      </div>
+      <div class="rule-item">
+        <span class="rule-bullet rule-green">✓</span>
+        <div><strong>Eligible Adult Driver (Weight &ge; 15.0 kg &amp; Sober):</strong> Engine is UNLOCKED (Motor spins forward on D27=HIGH, Buzzer Silent, OLED shows <code>[READY TO DRIVE]</code>).</div>
+      </div>
+      <div class="rule-item">
+        <span class="rule-bullet rule-red">✕</span>
+        <div><strong>Alcohol / Lit Match Hazard (MQ-3 or MQ-2 Spike):</strong> Engine immediately LOCKS for 5 seconds minimum! Continuous loud buzzer alarm sounds.</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Smart Ignition Interlock & Driver Eligibility System &bull; Portable Deployment Package
+    </div>
+  </div>
+</body>
+</html>
